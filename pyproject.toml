@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-usage-ledger"
+version = "0.1.0"
+description = "Track model tokens and costs from local JSONL logs without sending usage data anywhere."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "zchstime" }]
+keywords = ['llm', 'token-usage', 'cost-tracking', 'finops', 'ai-tools', 'local-first']
+
+[project.scripts]
+llm-ledger = "llm_usage_ledger.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
